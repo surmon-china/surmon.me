@@ -28,7 +28,7 @@
     "@unhead/vue": "^3.x",
     "@vue/devtools-api": "^8.2.x",
     "agentkeepalive": "^4.6.x",
-    "axios": "^1.21.x",
+    "axios": "^1.22.x",
     "bezier-easing": "^3.x",
     "fast-xml-parser": "^5.x",
     "fs-extra": "^11.4.x",
